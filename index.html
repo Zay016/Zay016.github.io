@@ -228,7 +228,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
       <div class="stack-card">
         <h3>Lenguajes</h3>
         <div class="tags">
-          <span class="tag">Python</span><span class="tag">JavaScript</span>
+          <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">TypeScript</span>
           <span class="tag">SQL</span><span class="tag">HTML5</span>
           <span class="tag">CSS3</span><span class="tag">SCSS</span>
         </div>
@@ -255,6 +255,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
         <div class="tags">
           <span class="tag">Playwright</span><span class="tag">requests</span>
           <span class="tag">BeautifulSoup</span><span class="tag">parsing HTML</span>
+          <span class="tag">Next.js</span><span class="tag">React</span>
         </div>
       </div>
       <div class="stack-card">
@@ -263,6 +264,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <span class="tag">Google Cloud</span><span class="tag">Compute Engine</span>
           <span class="tag">Linux</span><span class="tag">SSH</span>
           <span class="tag">systemd</span><span class="tag">venv</span>
+          <span class="tag">Cloudflare Workers</span><span class="tag">Cloudflare D1</span>
         </div>
       </div>
       <div class="stack-card">
@@ -271,6 +273,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <span class="tag">Git</span><span class="tag">GitHub</span>
           <span class="tag">Jira</span><span class="tag">pytest</span>
           <span class="tag">BPMN 2.0</span><span class="tag">Scrum</span>
+          <span class="tag">GitHub Actions</span>
         </div>
       </div>
     </div>
@@ -295,7 +298,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <li>Cadena de respaldo entre modelos —<strong> Mistral OCR → Gemini → OpenAI</strong>— con un validador que descarta extracciones incompletas antes de cargarlas.</li>
           <li>Reemplaza la carga manual de las listas de <strong>más de 10 proveedores</strong>.</li>
         </ul>
-        <div class="foot"><span class="privado">Flujo interno</span></div>
+        <div class="foot"><a href="https://github.com/Zay016/n8n-automatizaciones" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
 
       <article class="card">
@@ -308,7 +311,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <li>Persistencia dual: <strong>INSERT en MySQL</strong> para el histórico y carga en Google Sheets para la consulta diaria del equipo.</li>
           <li>Elimina la carga manual de <strong>10 cierres de caja por día</strong>.</li>
         </ul>
-        <div class="foot"><span class="privado">Flujo interno</span></div>
+        <div class="foot"><a href="https://github.com/Zay016/n8n-automatizaciones" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
 
       <article class="card">
@@ -321,7 +324,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <li>Migré uno de Playwright al <strong>consumo directo de la API</strong> del sitio: menos dependencias y menor tiempo de ejecución.</li>
           <li>Despliegue automatizado con un script de PowerShell (backup, SCP y prueba en el servidor).</li>
         </ul>
-        <div class="foot"><a href="https://github.com/Zay016/piaf-bot" target="_blank" rel="noopener">Ver código →</a></div>
+        <div class="foot"><a href="https://github.com/Zay016/piaf-bot" target="_blank" rel="noopener">Bot 1 →</a><a href="https://github.com/Zay016/casachina-bot" target="_blank" rel="noopener">Bot 2 →</a></div>
       </article>
 
       <article class="card">
@@ -346,6 +349,73 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <li>Reportes en Excel separados por resultado —creados, ya existentes, a revisar— para que el área usuaria valide antes de confirmar.</li>
         </ul>
         <div class="foot"><span class="privado">Script interno</span></div>
+      </article>
+
+    </div>
+
+    <p class="group-label"><span class="dot"></span> Apps web — veterinarias y pet shops</p>
+    <div class="grid" style="margin-bottom:38px">
+
+      <article class="card">
+        <span class="badge live">● Publicada</span>
+        <h3>Turnero Vet — turnos de radiología a domicilio</h3>
+        <p class="sub">JavaScript · Cloudflare Workers · D1 (SQLite) · Playwright</p>
+        <ul>
+          <li>Reserva online sin crear cuenta: la duración y el precio salen de la cantidad de placas y solo se ofrecen horarios donde entra el turno completo.</li>
+          <li>Paneles para el equipo de Rx, para cada veterinaria (con su link propio) y para la plataforma; altas por <strong>invitación</strong> que vence.</li>
+          <li><strong>Varios equipos en la misma app</strong> sin cruzar datos: el servidor filtra siempre por el equipo de la sesión. Contraseñas con PBKDF2 y cookie HttpOnly.</li>
+          <li><strong>79 controles automáticos</strong> contra una base local nueva en cada push (GitHub Actions).</li>
+        </ul>
+        <div class="foot"><a href="https://turnerovet.pages.dev" target="_blank" rel="noopener">Ver online →</a><span class="privado">Código privado</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge live">● Publicada</span>
+        <h3>Turnero Canino — peluquerías caninas</h3>
+        <p class="sub">JavaScript · Cloudflare Workers · D1 (SQLite)</p>
+        <ul>
+          <li>Turnos online para peluquerías: la duración se calcula por <strong>peso, pelo, nudos y servicio</strong>.</li>
+          <li>La reserva se guarda en <strong>una sola operación</strong> solo si no pisa otro turno: dos clientes nunca se llevan el mismo horario.</li>
+          <li>Panel con agenda del día, fichas con historial, bloqueos y cartel con QR. Primer cliente: Mandy Pet Shop.</li>
+          <li><strong>47 controles automáticos</strong> en cada push.</li>
+        </ul>
+        <div class="foot"><a href="https://turnerocanino.pages.dev" target="_blank" rel="noopener">Ver online →</a><span class="privado">Código privado</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge">Herramienta interna</span>
+        <h3>Compulsa de precios para un pet shop</h3>
+        <p class="sub">JavaScript · Cloudflare Workers · D1 · SheetJS</p>
+        <ul>
+          <li>Carga las listas de los proveedores en <strong>Excel o CSV</strong> y detecta sola las columnas de descripción, presentación y precio.</li>
+          <li>Vincula cada renglón a un producto del catálogo (con sugerencias) y muestra <strong>qué proveedor lo tiene más barato</strong>.</li>
+          <li>Si una lista falla a mitad de la carga, se deshace entera. Tests de la API sobre SQLite.</li>
+        </ul>
+        <div class="foot"><span class="privado">Código privado</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge live">● Publicada</span>
+        <h3>S.O.S Vet — guía de veterinarias de CABA</h3>
+        <p class="sub">Next.js · React · TypeScript</p>
+        <ul>
+          <li>Veterinarias y clínicas de los <strong>48 barrios</strong> de Buenos Aires, con guardias 24 h y filtro de <strong>abiertos ahora</strong>.</li>
+          <li>En <strong>español e inglés</strong>, pensada para vecinos y turistas, adaptada a celular.</li>
+          <li>Horarios que cruzan la medianoche bien calculados y cubiertos con tests.</li>
+        </ul>
+        <div class="foot"><a href="https://sos-vet.pages.dev" target="_blank" rel="noopener">Ver online →</a><span class="privado">Código privado</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge">Pet shop</span>
+        <h3>Catálogo con pedidos por WhatsApp</h3>
+        <p class="sub">HTML · CSS · JavaScript</p>
+        <ul>
+          <li>Catálogo con filtros por mascota y categoría y búsqueda que ignora tildes.</li>
+          <li>Carrito que arma el pedido y lo manda <strong>por WhatsApp</strong> con el mensaje listo; sin backend ni dependencias.</li>
+          <li>Productos cargados desde un CSV, con tests de la lógica.</li>
+        </ul>
+        <div class="foot"><a href="https://github.com/Zay016/petshop-catalogo" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
 
     </div>
@@ -397,7 +467,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <li>Sitio multipágina maquetado desde cero, con <strong>SCSS</strong> organizado en parciales y variables.</li>
           <li>Diseño <strong>responsive</strong> y estructura semántica.</li>
         </ul>
-        <div class="foot"><a href="https://github.com/Zay016/Proyecto-Animal-s" target="_blank" rel="noopener">Ver código →</a></div>
+        <div class="foot"><a href="https://zay016.github.io/Proyecto-Animal-s/" target="_blank" rel="noopener">Ver sitio →</a><a href="https://github.com/Zay016/Proyecto-Animal-s" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
 
     </div>

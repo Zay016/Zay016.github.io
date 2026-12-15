@@ -7,26 +7,34 @@
 <meta name="description" content="Portafolio de Zaylene Gascón. Desarrolladora junior orientada a automatización de procesos: Python, JavaScript, SQL, n8n y Google Cloud. Proyectos en producción y académicos.">
 <meta name="author" content="Zaylene Gascón">
 <meta property="og:title" content="Zaylene Gascón — Desarrolladora Jr. y Automatización de Procesos">
-<meta property="og:description" content="Python · JavaScript · SQL · n8n · Google Cloud. Bots y flujos de automatización corriendo en producción.">
+<meta property="og:description" content="Python · JavaScript · SQL · n8n · Cloudflare. Bots y flujos de automatización en producción y apps web para veterinarias y pet shops.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://zay016.github.io/">
+<meta property="og:image" content="https://zay016.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Zaylene Gascón — Desarrolladora Jr. y automatización de procesos">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbf6f0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#ffffff; --surface:#f7f8fa; --surface-2:#eef1f5; --border:#dde2e9;
-  --text:#12161c; --muted:#5b6572; --accent:#1f3b57; --accent-2:#2b7bb9;
-  --tag-bg:#eaf2f9; --tag-text:#1f3b57;
-  --shadow:0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
+  --bg:#fbf6f0; --surface:#fffdfa; --surface-2:#f4ebe1; --border:#ecdfd1;
+  --text:#2b1f19; --muted:#7a6558; --accent:#8c4a2f; --accent-2:#c2643a;
+  --tag-bg:#f7e7da; --tag-text:#8c4a2f;
+  --shadow:0 1px 2px rgba(80,40,20,.04), 0 10px 28px rgba(80,40,20,.07);
   --radius:14px; --maxw:1000px;
   --font:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
   --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --bg:#0d1117; --surface:#151b23; --surface-2:#1c232c; --border:#2a323c;
-    --text:#e6edf3; --muted:#9aa5b1; --accent:#7cc0ff; --accent-2:#58a6ff;
-    --tag-bg:#1b2733; --tag-text:#9fd0ff;
+    --bg:#17110e; --surface:#211915; --surface-2:#2a201b; --border:#3a2d25;
+    --text:#f4ebe3; --muted:#b9a698; --accent:#f2b48e; --accent-2:#e3895d;
+    --tag-bg:#33241c; --tag-text:#f2c3a5;
     --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.35);
   }
 }
@@ -56,12 +64,12 @@ nav ul a:hover{color:var(--text); text-decoration:none}
 @media(max-width:640px){ nav ul{display:none} }
 
 /* ---------- Hero ---------- */
-header{padding:74px 0 54px; border-bottom:1px solid var(--border)}
+header{padding:64px 0 54px; border-bottom:1px solid var(--border)}
 .eyebrow{
   font-family:var(--mono); font-size:13px; color:var(--accent-2);
   letter-spacing:.02em; margin:0 0 14px;
 }
-h1{font-size:clamp(2.1rem,5.2vw,3.15rem); line-height:1.1; letter-spacing:-.025em; margin:0 0 12px; font-weight:700}
+h1{font-family:var(--serif); font-size:clamp(2.9rem,7vw,4.6rem); line-height:1; letter-spacing:-.01em; margin:0 0 14px; font-weight:400}
 .role{font-size:clamp(1.05rem,2.4vw,1.28rem); color:var(--text); font-weight:600; margin:0 0 18px}
 .role span{color:var(--muted); font-weight:400}
 .lede{font-size:1.05rem; color:var(--muted); max-width:64ch; margin:0 0 28px}
@@ -84,7 +92,7 @@ h2{
   font-size:.83rem; text-transform:uppercase; letter-spacing:.13em;
   color:var(--accent-2); font-weight:700; margin:0 0 8px;
 }
-.h2sub{font-size:1.6rem; font-weight:700; letter-spacing:-.02em; margin:0 0 26px; line-height:1.25}
+.h2sub{font-family:var(--serif); font-size:clamp(2rem,4vw,2.5rem); font-weight:400; letter-spacing:-.005em; margin:0 0 26px; line-height:1.1}
 
 /* ---------- Stack ---------- */
 .stack{display:grid; grid-template-columns:repeat(auto-fit,minmax(255px,1fr)); gap:14px}
@@ -115,8 +123,8 @@ h2{
   text-transform:uppercase; padding:3px 8px; border-radius:5px; margin-bottom:12px;
   background:var(--tag-bg); color:var(--tag-text); font-weight:500;
 }
-.card .badge.live{background:#e7f6ec; color:#16794c}
-@media (prefers-color-scheme: dark){ .card .badge.live{background:#12301f; color:#5cd48f} }
+.card .badge.live{background:#e8f0e2; color:#4c7341}
+@media (prefers-color-scheme: dark){ .card .badge.live{background:#24301f; color:#a9cf98} }
 .card h3{font-size:1.11rem; font-weight:700; letter-spacing:-.015em; margin:0 0 6px; line-height:1.35}
 .card .sub{font-family:var(--mono); font-size:12.5px; color:var(--muted); margin:0 0 14px}
 .card ul{margin:0 0 16px; padding-left:18px; color:var(--muted); font-size:14.6px}
@@ -176,6 +184,98 @@ h2{
 }
 #lightbox .cerrar:hover{opacity:1}
 
+/* ---------- Portada (foto y numeros) ---------- */
+header{position:relative; overflow:hidden}
+header::before{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(640px 340px at 88% 0%, color-mix(in srgb, #e9a17a 30%, transparent), transparent 70%),
+    radial-gradient(520px 300px at 0% 100%, color-mix(in srgb, #d9b36c 18%, transparent), transparent 70%);
+}
+header::after{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.5;
+  background-image:linear-gradient(var(--border) 1px, transparent 1px), linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size:36px 36px;
+  -webkit-mask-image:radial-gradient(ellipse at 75% 20%, #000 0%, transparent 60%);
+          mask-image:radial-gradient(ellipse at 75% 20%, #000 0%, transparent 60%);
+}
+h1 .grad{
+  font-style:italic; padding-right:.06em;
+  background:linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.cifras{
+  display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:34px 0 0; padding:0; list-style:none;
+}
+.cifras li{
+  background:color-mix(in srgb, var(--surface) 80%, transparent); border:1px solid var(--border);
+  border-radius:12px; padding:14px 16px; backdrop-filter:blur(4px);
+}
+.cifras b{display:block; font-size:1.55rem; letter-spacing:-.02em; line-height:1.15; color:var(--text)}
+.cifras span{font-size:13px; color:var(--muted); line-height:1.35; display:block; margin-top:2px}
+@media(max-width:760px){ .cifras{grid-template-columns:repeat(2,1fr)} }
+
+.hero{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr); gap:44px; align-items:end}
+.retrato{
+  margin:0; position:relative; aspect-ratio:7/9; max-width:360px; justify-self:end; width:100%;
+  border-radius:999px 999px 26px 26px; overflow:hidden; isolation:isolate;
+  background:
+    radial-gradient(circle at 30% 25%, color-mix(in srgb, #ffffff 55%, transparent), transparent 45%),
+    linear-gradient(165deg, #f3c9ad 0%, #f1dcc6 50%, #e7d2b8 100%);
+  box-shadow:0 30px 60px -30px rgba(140,74,47,.5);
+}
+.retrato::after{content:""; position:absolute; inset:0; border-radius:inherit; border:1px solid rgba(255,255,255,.6); pointer-events:none}
+.retrato img{position:absolute; left:7%; bottom:0; width:86%; height:auto; display:block; filter:drop-shadow(0 12px 18px rgba(80,40,20,.2))}
+.retrato figcaption{
+  position:absolute; left:14px; bottom:14px; z-index:1; font-size:12.5px; font-weight:600; color:#2b1f19;
+  background:rgba(255,255,255,.82); backdrop-filter:blur(6px); padding:6px 11px; border-radius:999px;
+  display:flex; align-items:center; gap:7px;
+}
+.retrato figcaption::before{content:""; width:7px; height:7px; border-radius:50%; background:#6f9a62; box-shadow:0 0 0 3px rgba(111,154,98,.22)}
+@media (prefers-color-scheme: dark){
+  .retrato{background:radial-gradient(circle at 30% 25%, rgba(255,255,255,.12), transparent 45%), linear-gradient(165deg, #5a3626 0%, #3f2c20 55%, #2e241b 100%); box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+  .retrato::after{border-color:rgba(255,255,255,.12)}
+}
+@media(max-width:820px){
+  .hero{grid-template-columns:1fr; gap:26px}
+  .retrato{order:-1; justify-self:start; max-width:220px}
+}
+
+/* ---------- Filtros ---------- */
+.filtros{display:flex; flex-wrap:wrap; gap:8px; margin:-6px 0 30px}
+.filtros button{
+  font:inherit; font-size:14px; font-weight:600; padding:7px 14px; border-radius:999px; cursor:pointer;
+  border:1px solid var(--border); background:var(--surface); color:var(--muted); transition:.15s;
+}
+.filtros button:hover{color:var(--text); border-color:var(--accent-2)}
+.filtros button[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:#fff}
+@media (prefers-color-scheme: dark){ .filtros button[aria-pressed="true"]{color:#17110e} }
+.filtros .n{opacity:.65; font-weight:500; margin-left:4px}
+.grupo{margin-bottom:38px}
+.grupo[hidden]{display:none}
+.grupo .grid{margin-bottom:0 !important}
+
+/* cada grupo con su color (la rayita de arriba de las cards) */
+.grupo{--g:var(--accent-2)}
+.grupo[data-grupo="prod"]{--g:#6f9a62}
+.grupo[data-grupo="apps"]{--g:var(--accent-2)}
+.grupo[data-grupo="acad"]{--g:#c79a45}
+.grupo .group-label .dot{background:var(--g)}
+.grupo .card{position:relative; overflow:hidden}
+.grupo .card::before{content:""; position:absolute; left:0; right:0; top:0; height:3px; background:var(--g); opacity:.85}
+.grupo .card:hover{border-color:var(--g)}
+@media(min-width:700px){ .grupo .grid > .card:last-child:nth-child(odd){grid-column:1 / -1} }
+.card .foot a{font-weight:600}
+
+/* ---------- Animacion al scrollear ---------- */
+.js .aparece{opacity:0; transform:translateY(14px); transition:opacity .5s ease, transform .5s ease}
+.js .aparece.visto{opacity:1; transform:none}
+@media (prefers-reduced-motion: reduce){ .js .aparece{opacity:1; transform:none; transition:none} html{scroll-behavior:auto} }
+
+/* marca en el menu donde estoy */
+nav ul a.activo{color:var(--text); box-shadow:inset 0 -2px 0 var(--accent-2)}
+nav ul a{padding:4px 0}
+
 footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
 </style>
 </head>
@@ -195,8 +295,10 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
 
 <header id="top">
   <div class="wrap">
+    <div class="hero">
+    <div class="hero-texto">
     <p class="eyebrow">// Buenos Aires, Argentina</p>
-    <h1>Zaylene Gascón</h1>
+    <h1>Zaylene <span class="grad">Gascón</span></h1>
     <p class="role">Desarrolladora Jr. <span>— Automatización de procesos</span></p>
     <p class="lede">
       Estudiante de la <strong>Tecnicatura Universitaria en Programación (UTN)</strong>.
@@ -217,6 +319,18 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
       <span>gzaylene@gmail.com</span>
       <span>+54 9 11 5488-0092</span>
     </p>
+    </div>
+    <figure class="retrato">
+      <img src="img/zaylene.webp" width="560" height="753" alt="Zaylene Gascón">
+      <figcaption>Python · JavaScript · n8n</figcaption>
+    </figure>
+    </div>
+    <ul class="cifras" aria-label="Algunos números">
+      <li><b>+10</b><span>listas de proveedores procesadas sin carga manual</span></li>
+      <li><b>10</b><span>cierres de caja por día registrados solos</span></li>
+      <li><b>+1.300</b><span>equipos en el inventario con QR</span></li>
+      <li><b>4</b><span>apps web publicadas en Cloudflare</span></li>
+    </ul>
   </div>
 </header>
 
@@ -285,8 +399,16 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
     <h2>Proyectos</h2>
     <p class="h2sub">Lo que construí</p>
 
+    <div class="filtros" role="group" aria-label="Filtrar proyectos">
+      <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-filtro="prod" aria-pressed="false">En producción</button>
+      <button type="button" data-filtro="apps" aria-pressed="false">Apps web</button>
+      <button type="button" data-filtro="acad" aria-pressed="false">Académicos</button>
+    </div>
+
+    <div class="grupo" data-grupo="prod">
     <p class="group-label"><span class="dot"></span> En producción — usados a diario en una empresa gastronómica</p>
-    <div class="grid" style="margin-bottom:38px">
+    <div class="grid">
 
       <article class="card">
         <span class="badge live">● En producción</span>
@@ -352,9 +474,11 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
       </article>
 
     </div>
+    </div>
 
+    <div class="grupo" data-grupo="apps">
     <p class="group-label"><span class="dot"></span> Apps web — veterinarias y pet shops</p>
-    <div class="grid" style="margin-bottom:38px">
+    <div class="grid">
 
       <article class="card">
         <span class="badge live">● Publicada</span>
@@ -419,8 +543,10 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
       </article>
 
     </div>
+    </div>
 
-    <p class="group-label"><span class="dot muted"></span> Académicos y formación — UTN y cursos</p>
+    <div class="grupo" data-grupo="acad">
+    <p class="group-label"><span class="dot"></span> Académicos y formación — UTN y cursos</p>
     <div class="grid">
 
       <article class="card">
@@ -470,6 +596,7 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
         <div class="foot"><a href="https://zay016.github.io/Proyecto-Animal-s/" target="_blank" rel="noopener">Ver sitio →</a><a href="https://github.com/Zay016/Proyecto-Animal-s" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
 
+    </div>
     </div>
   </div>
 </section>
@@ -620,6 +747,41 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') cerrar();
   });
+})();
+/* filtros de proyectos + animacion al bajar + menu activo */
+(function () {
+  document.documentElement.classList.add('js');
+
+  var botones = document.querySelectorAll('.filtros button');
+  var grupos = document.querySelectorAll('.grupo');
+  botones.forEach(function (b) {
+    var g = document.querySelector('.grupo[data-grupo="' + b.dataset.filtro + '"]');
+    var n = b.dataset.filtro === 'todos' ? document.querySelectorAll('.grupo .card').length : g.querySelectorAll('.card').length;
+    // le pongo la cantidad al lado del nombre
+    b.insertAdjacentHTML('beforeend', '<span class="n">' + n + '</span>');
+    b.addEventListener('click', function () {
+      botones.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      grupos.forEach(function (gr) { gr.hidden = b.dataset.filtro !== 'todos' && gr.dataset.grupo !== b.dataset.filtro; });
+      grupos.forEach(function (gr) { gr.querySelectorAll('.aparece').forEach(function (c) { c.classList.add('visto'); }); });
+    });
+  });
+
+  var piezas = document.querySelectorAll('.card, .stack-card, .ti, .contact a, .cifras li');
+  if (!('IntersectionObserver' in window)) return; // navegador viejo: se ve todo igual sin animacion
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -40px 0px' });
+  piezas.forEach(function (el) { el.classList.add('aparece'); io.observe(el); });
+
+  var links = {};
+  document.querySelectorAll('nav ul a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  var io2 = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting || !links[e.target.id]) return;
+      Object.keys(links).forEach(function (k) { links[k].classList.toggle('activo', k === e.target.id); });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('section[id]').forEach(function (sec) { io2.observe(sec); });
 })();
 </script>
 </body>

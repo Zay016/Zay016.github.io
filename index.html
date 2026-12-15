@@ -415,8 +415,8 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
         <h3>Pipeline de listas de precios con IA</h3>
         <p class="sub">n8n · JavaScript · Gemini · OpenAI · Mistral OCR</p>
         <ul>
-          <li>Flujo de <strong>más de 25 nodos</strong> que recibe listas de precios por webhook en Excel, PDF o imagen y devuelve un JSON normalizado de productos, unidades y precios.</li>
-          <li><strong>13 nodos Code</strong> en JavaScript con parsers dedicados por proveedor, normalización de unidades y corrección del formato numérico argentino (punto de miles / coma decimal).</li>
+          <li>Flujo de <strong>30 nodos</strong> que recibe listas de precios por webhook en Excel, PDF o imagen y devuelve un JSON normalizado de productos, unidades y precios.</li>
+          <li><strong>12 nodos Code</strong> en JavaScript con parsers dedicados por proveedor, normalización de unidades y corrección del formato numérico argentino (punto de miles / coma decimal).</li>
           <li>Cadena de respaldo entre modelos —<strong> Mistral OCR → Gemini → OpenAI</strong>— con un validador que descarta extracciones incompletas antes de cargarlas.</li>
           <li>Reemplaza la carga manual de las listas de <strong>más de 10 proveedores</strong>.</li>
         </ul>
@@ -459,6 +459,19 @@ footer{padding:34px 0 46px; color:var(--muted); font-size:13.5px}
           <li>Partí de una base existente: rediseñé el ruteo por tipo de equipo y agregué versión de despliegue visible para diagnosticar publicaciones desactualizadas.</li>
         </ul>
         <div class="foot"><a href="https://github.com/Zay016/inventario-qr-equipos" target="_blank" rel="noopener">Ver código →</a></div>
+      </article>
+
+      <article class="card">
+        <span class="badge live">● En producción · interno</span>
+        <h3>Plataforma de Cajas y facturador ARCA</h3>
+        <p class="sub">JavaScript · Cloudflare Workers · D1 · Python · Playwright</p>
+        <ul>
+          <li>Tablero del área de Cajas que sigue cada mes <strong>por etapas</strong> (pendiente, en curso, revisar, listo) con bitácora de quién hizo qué. Los bots avisan solos su avance. <strong>44 pruebas</strong> automáticas.</li>
+          <li><strong>Facturador electrónico conectado a ARCA</strong> (WSAA + WSFEv1) para todas las apps del grupo: los pedidos llegan por WhatsApp y nada se emite sin el "sí" de una persona.</li>
+          <li>Bot que baja las <strong>liquidaciones de tarjetas de todas las sociedades</strong>, controla que cierren contra el total y arma el resumen de comisiones e impuestos.</li>
+          <li>Integraciones diarias con el ERP y el sistema de punto de venta.</li>
+        </ul>
+        <div class="foot"><span class="privado">Proyecto interno · código confidencial</span></div>
       </article>
 
       <article class="card">
